@@ -1,1 +1,1 @@
-# dc-gt-cnd-media-gateway
+# dc-gt-cdn-media-gateway
